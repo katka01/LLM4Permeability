@@ -50,9 +50,9 @@ Without e-INFRA access, the same open-weight model can be run locally with any O
 
 All paths are relative to the repository root. Run the notebooks in this order:
 
-1. **`01_download_europepmc.ipynb`** reads `dois.xlsx` and saves each available article as `data_for_analysis/<file_name>.xml`. Supplementary files are unpacked into `data_for_analysis/SI/` and prefixed with the paper's `file_name`.
-   Articles that are not available in Europe PMC must be obtained as PDF, converted to XML with GROBID and saved as `data_for_analysis/<file_name>.xml`. Their supplementary files go to `data_for_analysis/SI/`, with names starting with `<file_name>_`. PDF supplementary files must also be converted with GROBID.
-2. **`02_prepare_inputs.ipynb`** creates `data_for_analysis/final_inputs/<file_name>/` for every paper. Tables are first extracted into Excel files; check and correct them manually before they are converted to Markdown (see the Supporting Information of the article for the corrections we made).
+1. **`01_download_europepmc.ipynb`** reads `dois.xlsx` and saves each available article as `data_for_analysis/{file_name}.xml`. Supplementary files are unpacked into `data_for_analysis/SI/` and prefixed with the paper's `file_name`.
+   Articles that are not available in Europe PMC must be obtained as PDF, converted to XML with GROBID and saved as `data_for_analysis/{file_name}.xml`. Their supplementary files go to `data_for_analysis/SI/`, with names starting with `{file_name}_`. PDF supplementary files must also be converted with GROBID.
+2. **`02_prepare_inputs.ipynb`** creates `data_for_analysis/final_inputs/{file_name}/` for every paper. Tables are first extracted into Excel files; check and correct them manually before they are converted to Markdown (see the Supporting Information of the article for the corrections we made).
 3. **`03_llm_extraction.ipynb`** processes one paper at a time: set `INPUT_FOLDER` to the paper's folder in `data_for_analysis/final_inputs/` and run the notebook. It writes `output_text.txt` (first LLM step) and `output_table.csv` (extracted records with SMILES) into that folder.
 4. **`04_postprocessing.ipynb`** merges all `output_table.csv` files into `final_dataset/merged_output_table.csv` and writes the final dataset to `final_dataset/final_dataset.xlsx`.
 
