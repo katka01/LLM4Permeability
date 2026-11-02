@@ -1,0 +1,16 @@
+# Python 3.11 recommended
+jupyter
+pandas>=2.0
+numpy>=1.24
+requests>=2.28
+lxml>=4.9
+python-docx>=1.0
+openpyxl>=3.1
+xlsxwriter>=3.0
+tabulate>=0.9
+openai>=1.0
+chembl-downloader>=0.4
+rdkit>=2023.9
+matplotlib>=3.7
+seaborn>=0.13
+matplotlib-venn>=0.11

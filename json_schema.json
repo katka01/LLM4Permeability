@@ -1,0 +1,223 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "stirring_rpm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "pH_donor": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "pH_acceptor": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "A->B",
+            "B->A",
+            "A->B and B->A"
+          ]
+        },
+        "inhibitors": {
+          "type": "boolean"
+        },
+        "inhibitors_details": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "other_compounds/medium": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "temperature_C": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "time_of_measurement": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "time_of_measurement_unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "extractions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "compound": {
+            "type": "string"
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "A->B",
+              "B->A",
+              "A->B and B->A"
+            ]
+          },
+          "measured_compound_concentration": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "measured_compound_unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "time_of_cultivation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "Permeability_A2B": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "Permeability_A2B_sd": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "Permeability_A2B_se": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "Permeability_A2B_units": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "Permeability_B2A": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "Permeability_B2A_sd": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "Permeability_B2A_se": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "Permeability_B2A_units": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pH_donor": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "pH_acceptor": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "stirring_rpm": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "inhibitors": {
+            "type": "boolean"
+          },
+          "inhibitors_details": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "other_compounds/medium": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "temperature_C": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "time_of_measurement": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "time_of_measurement_unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_hint": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "compound",
+          "Permeability_A2B",
+          "Permeability_B2A",
+          "source_hint"
+        ]
+      }
+    }
+  },
+  "required": [
+    "extractions"
+  ]
+}
