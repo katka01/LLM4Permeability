@@ -1,4 +1,4 @@
-# LLM4Permeability
+# Leveraging Large Language Models to Extract Caco-2 Permeability Data from Literature
 
 Code accompanying the manuscript *Leveraging Large Language Models to Extract Caco-2 Permeability Data from Literature* (Storchmannová, Juklová, Yesylevskyy, Berka).
 
