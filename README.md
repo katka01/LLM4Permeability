@@ -69,8 +69,8 @@ LLM outputs are not fully deterministic, even with temperature = 0, so rerunning
 
 ## Citation
 
-If you use this code, please cite the article (citation will be added after publication).
+If you use this code, please cite the article (citation will be added after publication). 
 
 ## License
 
-To be added.
+MIT
