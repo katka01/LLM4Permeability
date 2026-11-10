@@ -19,7 +19,7 @@ The pipeline extracts experimental Caco-2 permeability values and their experime
 | `Table of permeability units.xlsx`, `Table of concentration units.xlsx` | Unit-conversion tables used in step 4 |
 | `dois.xlsx` | The 100 articles of the proof-of-concept dataset (`file_name`, `DOI`) |
 
-The article texts cannot be shared because of publisher copyright. They can be regenerated from the DOIs in `dois.xlsx` as described below.
+The raw article texts extracted from the papers cannot be shared due to publisher copyright - they can be analyzed only locally. However, they can be regenerated from the paper DOIs in `dois.xlsx` as described below.
 
 ## Installation
 
