@@ -1,16 +1,35 @@
-# Python 3.11 recommended
-jupyter
-pandas>=2.0
-numpy>=1.24
-requests>=2.28
-lxml>=4.9
-python-docx>=1.0
-openpyxl>=3.1
-xlsxwriter>=3.0
-tabulate>=0.9
-openai>=1.0
-chembl-downloader>=0.4
-rdkit>=2023.9
-matplotlib>=3.7
-seaborn>=0.13
-matplotlib-venn>=0.11
+# Python 3.11
+# Versions used to produce the results reported in the article.
+
+# Notebook environment
+jupyterlab==4.5.7
+
+# Data handling (all notebooks)
+pandas==3.0.3
+numpy==1.26.4
+openpyxl==3.1.5
+xlsxwriter==3.2.9
+xlrd==2.0.2
+tabulate==0.10.0
+
+# 01 - download from Europe PMC
+requests==2.34.2
+
+# 02 - preparation of inputs
+lxml==6.1.1
+python-docx==1.2.0
+# Optional, Windows only: conversion of .doc files with Microsoft Word
+# (LibreOffice is used first if it is installed)
+# pywin32
+
+# 03 - LLM extraction
+openai==2.38.0
+chembl-downloader==0.5.2
+
+# 04 - postprocessing
+rdkit==2023.9.5
+
+# 05, 06 - data analysis and figures
+matplotlib==3.11.2
+matplotlib-venn==1.1.2
+seaborn==0.13.2
