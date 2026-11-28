@@ -31,5 +31,4 @@ rdkit==2023.9.5
 
 # 05, 06 - data analysis and figures
 matplotlib==3.11.2
-matplotlib-venn==1.1.2
 seaborn==0.13.2
