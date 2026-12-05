@@ -1,6 +1,6 @@
-# Leveraging Large Language Models to Extract Caco-2 Permeability Data from Literature
+# LLM4Permeability: Extracting Permeability Data with Context from Literature Using Large Language Models
 
-Code accompanying the manuscript *Leveraging Large Language Models to Extract Caco-2 Permeability Data from Literature* (Storchmannová, Juklová, Yesylevskyy, Berka).
+Code accompanying the manuscript *LLM4Permeability: Extracting Permeability Data with Context from Literature Using Large Language Models* (Storchmannová, Juklová, Yesylevskyy, Berka).
 
 The pipeline extracts experimental Caco-2 permeability values and their experimental conditions (transport direction, donor concentration, pH, temperature, stirring, transporter inhibitors, transport medium, cell culture and assay duration) from scientific articles and their supplementary information. It uses a large language model (GPT-oss-120b) in two steps: a summary of the experimental methodology, followed by a structured extraction guided by a JSON schema. Compound structures (SMILES) are retrieved from ChEMBL 36.
 
