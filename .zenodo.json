@@ -1,0 +1,35 @@
+{
+  "title": "LLM4Permeability: Extracting Permeability Data with Context from Literature Using Large Language Models",
+  "upload_type": "software",
+  "description": "<p>Code, prompts and JSON schema of the LLM4Permeability pipeline. The pipeline extracts experimental Caco-2 permeability values and their experimental conditions (transport direction, donor concentration, pH, temperature, stirring, transporter inhibitors, transport medium, cell culture and assay duration) from scientific articles and their supplementary information using the open-weight large language model GPT-oss-120b, and retrieves compound structures (SMILES) from ChEMBL 36. Six Jupyter Notebooks cover download from Europe PMC, input preparation, two-pass LLM extraction, post-processing and the use-case analyses.</p>",
+  "creators": [
+    {
+      "name": "Storchmannová, Kateřina",
+      "affiliation": "Department of Physical Chemistry, Faculty of Science, Palacký University Olomouc",
+      "orcid": "0000-0003-0285-6948"
+    },
+    {
+      "name": "Juklová, Aneta",
+      "affiliation": "Department of Physical Chemistry, Faculty of Science, Palacký University Olomouc"
+    },
+    {
+      "name": "Yesylevskyy, Semen",
+      "affiliation": "Palacký University Olomouc; Institute of Organic Chemistry and Biochemistry, Czech Academy of Sciences; Receptor.AI Inc.",
+      "orcid": "0000-0002-6748-8931"
+    },
+    {
+      "name": "Berka, Karel",
+      "affiliation": "Department of Physical Chemistry, Faculty of Science, Palacký University Olomouc",
+      "orcid": "0000-0001-9472-2589"
+    }
+  ],
+  "keywords": [
+    "large language models",
+    "permeability",
+    "Caco-2",
+    "text mining",
+    "data mining"
+  ],
+  "license": "MIT",
+  "language": "eng"
+}
