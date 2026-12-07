@@ -1,4 +1,4 @@
-# Python 3.11
+# Python 3.11.15
 # Versions used to produce the results reported in the article.
 
 # Notebook environment

@@ -23,7 +23,7 @@ The raw article texts extracted from the papers cannot be shared due to publishe
 
 ## Installation
 
-Python 3.11 is recommended.
+The results reported in the article were produced with Python 3.11.15; Python 3.11 is recommended.
 
 ```bash
 pip install -r requirements.txt
