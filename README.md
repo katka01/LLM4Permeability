@@ -71,6 +71,8 @@ LLM outputs are not fully deterministic, even with temperature = 0, so rerunning
 
 If you use this code, please cite the article (citation will be added after publication). 
 
+The code is archived on Zenodo: version v1.0.0, used for the results reported in the article, [doi:10.5281/zenodo.24945899](https://doi.org/10.5281/zenodo.24945899); all versions, [doi:10.5281/zenodo.24945898](https://doi.org/10.5281/zenodo.24945898).
+
 ## License
 
 MIT
